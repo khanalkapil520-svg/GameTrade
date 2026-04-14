@@ -1,0 +1,15 @@
+<resources>
+
+    <style name="Theme.MyFirstApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#EAF8FF</item>
+        <item name="android:statusBarColor">#EAF8FF</item>
+        <item name="android:navigationBarColor">#EAF8FF</item>
+    </style>
+
+    <style name="Theme.MyFirstApp.Starting" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#EAF8FF</item>
+        <item name="android:statusBarColor">#EAF8FF</item>
+        <item name="android:navigationBarColor">#EAF8FF</item>
+    </style>
+
+</resources>
